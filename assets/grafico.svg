@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-label="trays per product">
+<rect width="760" height="340" rx="18" fill="#0b0f17"/>
+<text x="36" y="44" fill="#e8edf5" font-size="22" font-weight="800">ara1953 · trays per product (demo)</text>
+<text x="36" y="106" fill="#c6d2e4" font-size="16">Pão francês</text><rect x="200" y="84" width="400" height="30" rx="8" fill="#f472b6"/><text x="608" y="106" fill="#e8edf5" font-size="16" font-weight="700">10</text>
+<text x="36" y="158" fill="#c6d2e4" font-size="16">Croissant</text><rect x="200" y="136" width="200" height="30" rx="8" fill="#f472b6"/><text x="408" y="158" fill="#e8edf5" font-size="16" font-weight="700">5</text>
+<text x="36" y="210" fill="#c6d2e4" font-size="16">Bolo de cenoura</text><rect x="200" y="188" width="120" height="30" rx="8" fill="#f472b6"/><text x="328" y="210" fill="#e8edf5" font-size="16" font-weight="700">3</text>
+<text x="36" y="262" fill="#c6d2e4" font-size="16">Pão de queijo</text><rect x="200" y="240" width="240" height="30" rx="8" fill="#f472b6"/><text x="448" y="262" fill="#e8edf5" font-size="16" font-weight="700">6</text>
+</svg>
