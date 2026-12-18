@@ -1,0 +1,43 @@
+{
+  "open_time": "07:00",
+  "oven_trays": 8,
+  "window_min": 240,
+  "products": [
+    {
+      "name": "Pão francês",
+      "demand": 240,
+      "tray_capacity": 24,
+      "bake_min": 18,
+      "proof_min": 60,
+      "flour_g_per_unit": 32,
+      "oven_c": 220
+    },
+    {
+      "name": "Croissant",
+      "demand": 60,
+      "tray_capacity": 12,
+      "bake_min": 16,
+      "proof_min": 120,
+      "flour_g_per_unit": 38,
+      "oven_c": 190
+    },
+    {
+      "name": "Bolo de cenoura",
+      "demand": 12,
+      "tray_capacity": 4,
+      "bake_min": 40,
+      "proof_min": 0,
+      "flour_g_per_unit": 220,
+      "oven_c": 180
+    },
+    {
+      "name": "Pão de queijo",
+      "demand": 180,
+      "tray_capacity": 30,
+      "bake_min": 22,
+      "proof_min": 0,
+      "flour_g_per_unit": 18,
+      "oven_c": 200
+    }
+  ]
+}
